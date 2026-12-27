@@ -14,7 +14,7 @@ defmt-rtt = "0.4"
 panic-probe = { version = "0.3", features = ["print-defmt"] }
 
 # We're using a Pico by default on this template
-rp-pico = "0.8"
+rp-pico = "0.9"
 panic-halt = "0.2.0"
 fugit = "0.3.7"
 embedded-graphics = "0.8.1"
